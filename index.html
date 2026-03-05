@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>가뿐뷰티 | 자수정 괄사 플레이트</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #fcf8ff;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* 네이버 스마트스토어 기준 가로폭 860px */
+        .container-wrapper {
+            width: 100%;
+            max-width: 860px;
+            background-color: #fff;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* 미묘한 노이즈 질감 배경 */
+        .noise-bg {
+            position: relative;
+        }
+        .noise-bg::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            opacity: 0.04;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3External%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            z-index: 1;
+        }
+
+        /* 글래스모피즘 카드 */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.45);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            border-radius: 30px;
+            box-shadow: 0 10px 40px 0 rgba(107, 70, 193, 0.05);
+            z-index: 2;
+            position: relative;
+        }
+
+        .section-page {
+            padding: 80px 50px; /* 섹션 상하 패딩 소폭 축소 */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #805ad5 0%, #d53f8c 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .dash-line {
+            border-top: 2px dashed #e2e8f0;
+            width: 100%;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body class="noise-bg">
+
+<div class="container-wrapper shadow-2xl">
+    
+    <!-- HEADER: 가뿐뷰티 로고 -->
+    <header class="w-full pt-12 pb-6 flex justify-center bg-white border-b border-gray-50">
+        <img src="images/1. 가뿐뷰티.jpg" alt="가뿐뷰티 로고" class="h-44 w-auto object-contain">
+    </header>
+
+    <!-- SECTION 1: HERO (메인 비주얼) -->
+    <section class="section-page bg-gradient-to-b from-[#f9f5ff] to-[#fff]">
+        <div class="dash-line"></div>
+        <div class="text-center px-4">
+            <h1 class="text-[28px] font-bold leading-[1.6] mb-2 break-keep text-gray-800">
+                자수정 파우더를 첨가해서 만든 괄사 플레이트로 부위별 맞춤 마사지를 통한<br>
+                매끈하고 윤기나는 피부를 되찾아 주는 자수정 괄사 플레이트
+            </h1>
+        </div>
+        <div class="dash-line mb-8"></div>
+
+        <!-- 박스 사이즈 축소 및 가격 상단 이동 적용 -->
+        <div class="glass-card w-full overflow-hidden text-center max-w-[90%]">
+            <!-- 메인 제품 이미지: 상하 여백을 줄여 전체 높이 축소 -->
+            <div class="w-full flex items-center justify-center py-6">
+                <img src="images/2. 괄사.jpg" alt="자수정 괄사 플레이트" class="max-w-[70%] h-auto drop-shadow-3xl" style="mix-blend-mode: multiply;">
+            </div>
+            
+            <!-- 가격 정보 영역: 패딩을 줄이고 이미지에 더 밀착시켜 위로 올림 -->
+            <div class="px-12 pb-8">
+                <div class="flex justify-between items-center border-t border-purple-100 pt-6">
+                    <div class="text-left">
+                        <p class="text-gray-400 line-through text-xl mb-0.5">소비자가 11,000원</p>
+                        <div class="flex flex-col">
+                            <p class="text-4xl font-black text-purple-700">판매가 9,900원</p>
+                            <span class="text-lg text-gray-500 font-bold text-right -mt-1">택배비 별도</span>
+                        </div>
+                    </div>
+                    <div class="bg-purple-600 text-white px-8 py-4 rounded-2xl text-xl font-black shadow-lg">
+                        가뿐뷰티 특가
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 제품 스펙 -->
+        <div class="mt-12 w-full flex justify-center gap-20 px-10 border-l-4 border-purple-200 py-4 bg-purple-50/30 rounded-r-3xl">
+            <div class="text-2xl">
+                <span class="font-bold text-gray-500 mr-4">소재 |</span>
+                <span class="font-medium">자수정</span>
+            </div>
+            <div class="text-2xl">
+                <span class="font-bold text-gray-500 mr-4">크기 |</span>
+                <span class="font-medium">약 15 x 9.8 (cm)</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: USAGE (상세 설명 및 패키지 이미지) -->
+    <section class="section-page bg-white">
+        <div class="w-full">
+            <h2 class="text-4xl font-black mb-12 text-gray-900 text-center">부위별 사용방법</h2>
+            
+            <p class="text-[26px] font-bold text-purple-600 mb-10 text-center">
+                반드시 오일이나 크림 등을 바르고 사용하십시오.~
+            </p>
+
+            <div class="grid grid-cols-1 gap-6 mb-16">
+                <div class="glass-card p-10 flex items-start gap-8">
+                    <span class="text-4xl font-black text-purple-300 italic">01.</span>
+                    <div>
+                        <h3 class="text-2xl font-extrabold mb-3 text-purple-900">어깨, 등</h3>
+                        <p class="text-2xl text-gray-600 leading-relaxed">어깨와 등을 위에서 아래로 긁어 준다.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card p-10 flex items-start gap-8">
+                    <span class="text-4xl font-black text-purple-300 italic">02.</span>
+                    <div>
+                        <h3 class="text-2xl font-extrabold mb-3 text-purple-900">복부</h3>
+                        <p class="text-2xl text-gray-600 leading-relaxed">뱃살 부위를 시계방향으로 밀어주고 마사지 해 준다.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card p-10 flex items-start gap-8">
+                    <span class="text-4xl font-black text-purple-300 italic">03.</span>
+                    <div>
+                        <h3 class="text-2xl font-extrabold mb-3 text-purple-900">엉덩이</h3>
+                        <p class="text-2xl text-gray-600 leading-relaxed">엉덩이 부위를 시계방향으로 밀어주고 마사지 해준다.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card p-10 flex items-start gap-8">
+                    <span class="text-4xl font-black text-purple-300 italic">04.</span>
+                    <div>
+                        <h3 class="text-2xl font-extrabold mb-3 text-purple-900">팔뚝, 겨드랑이</h3>
+                        <p class="text-2xl text-gray-600 leading-relaxed">팔뚝 부위와 겨드랑이를 원을 그리며 올리듯 밀어주고 마사지 해 준다.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 제품 패키지 및 텍스트 포함 이미지 배치 -->
+            <div class="w-full flex justify-center mb-16 px-4">
+                <img src="images/자수정 괄사 플레이트 상세 안내.jpg" alt="자수정 괄사 플레이트 상세 안내" class="w-full h-auto rounded-3xl shadow-lg border border-gray-100">
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: OPTION (케어세르브 메카닉 겔) -->
+    <section class="section-page bg-[#fff5f8]">
+        <div class="text-center mb-16">
+            <span class="text-purple-600 font-bold text-xl tracking-widest mb-4 block uppercase font-mono">Synergy Option</span>
+            <h2 class="text-4xl font-black mb-6">시너지 UP! 추천 옵션</h2>
+            <p class="text-2xl text-gray-500">괄사 마사지 시 피부 자극을 줄여주는 필수 파트너</p>
+        </div>
+
+        <div class="glass-card w-full overflow-hidden border-none shadow-xl">
+            <!-- 섹션 바탕 전체 핑크 톤 적용 -->
+            <div class="bg-gradient-to-r from-[#ffeef4] to-[#ffdce8] p-12 flex flex-col md:flex-row items-center gap-10">
+                <!-- 화이트 동그라미 안에 제품 이미지를 정확히 맞춤 -->
+                <div class="w-64 h-64 bg-white rounded-full flex items-center justify-center shrink-0 shadow-md overflow-hidden relative border-4 border-white">
+                     <img src="images/3. 겔.jpg" alt="케어세르브 메카닉 겔" class="w-full h-full object-contain p-2 transition-transform duration-500 hover:scale-105" style="mix-blend-mode: multiply;">
+                </div>
+                <div>
+                    <h3 class="text-3xl font-black text-gray-800 mb-6 italic">CareCellve MECHANIC GEL</h3>
+                    <ul class="space-y-4 text-xl font-medium text-gray-700">
+                        <li class="flex items-center gap-3"><span class="text-green-500 text-2xl">✔</span> EWG GREEN 등급 피부 친화 성분</li>
+                        <li class="flex items-center gap-3"><span class="text-green-500 text-2xl">✔</span> 무색소 · 무향 · 피부 저자극 화장품</li>
+                        <li class="flex items-center gap-3"><span class="text-green-500 text-2xl">✔</span> 카바카바 추출물 함유 (진정/릴렉싱)</li>
+                        <li class="flex items-center gap-3"><span class="text-green-500 text-2xl">✔</span> 수분감 가득, 긴 점도 유지</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="p-10 bg-white/60">
+                <div class="mb-10">
+                    <h4 class="text-2xl font-bold mb-4 text-purple-700 flex items-center gap-2">
+                        <span class="w-2 h-8 bg-purple-700 inline-block rounded-full"></span>
+                        사용 방법
+                    </h4>
+                    <p class="text-2xl text-gray-600 leading-relaxed mb-6 font-medium">
+                        마사지 부위에 충분히 도포한 후 괄사를 사용하십시오. 사용 후에는 물수건이나 물티슈로 가볍게 닦아내면 산뜻하게 마무리됩니다.
+                    </p>
+                </div>
+
+                <!-- 상세 정보 카드 -->
+                <div class="bg-white/40 rounded-3xl p-8 border border-white/60 shadow-inner mb-10">
+                    <div class="grid grid-cols-1 gap-6 text-xl">
+                        <div class="flex flex-col border-b border-purple-100 pb-4">
+                            <span class="font-bold text-gray-400 mb-1">화장품 제조업자 및 화장품 책임 판매업자</span>
+                            <span class="font-bold text-gray-800 text-2xl">제너럴바이오(주)</span>
+                        </div>
+                        <div class="flex flex-col border-b border-purple-100 pb-4">
+                            <span class="font-bold text-gray-400 mb-1">제조국</span>
+                            <span class="font-bold text-gray-800 text-2xl text-purple-600">대한민국</span>
+                        </div>
+                        <div class="flex flex-col gap-3">
+                            <span class="font-bold text-gray-400">전성분</span>
+                            <p class="text-base text-gray-500 leading-relaxed text-justify bg-white/30 p-4 rounded-xl">
+                                정제수, 다이프로필렌글라이콜, 글리세레스-26, 카보머, 트로메타민, 하이드록시아세토페논, 글리세린, 폴리아크릴레이트크로스폴리머-6, 알란토인, 다이포타슘글리시리제이트, 카프릴릴글라이콜, 1,2-헥산다이올, 글리세릴아크릴레이트/아크릴릭애씨드코폴리머, 피브이엠/엠에이코폴리머, 카바카바잎/뿌리/줄기추출물, t-부틸알코올, 녹차추출물, 병풀추출물, 초피나무열매추출물, 할미꽃추출물, 우스니아추출물
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex justify-between items-center bg-purple-50 p-6 rounded-2xl">
+                    <span class="text-2xl font-bold text-gray-700">용량 : 250 mL</span>
+                    <span class="text-2xl font-black text-purple-600 underline underline-offset-8">옵션에서 선택 가능</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: CAUTIONS -->
+    <section class="section-page bg-white">
+        <div class="w-full">
+            <h2 class="text-4xl font-black text-gray-900 mb-12 text-center">사용시 주의사항</h2>
+            
+            <div class="glass-card p-12 bg-gray-50/30 border-gray-200">
+                <ul class="space-y-8 text-[22px] leading-[1.7] text-gray-700 font-medium">
+                    <li class="flex gap-5">
+                        <span class="text-red-500 font-black shrink-0">1.</span>
+                        <span>괄사로 피부에 직접 대고 밀 경우 마찰이 생겨 피부가 손상될 수 있으니 마사지할 부위에 <span class="text-purple-700 font-bold underline decoration-2">반드시 오일이나 크림 등을 바르고 사용하십시오.</span></span>
+                    </li>
+                    <li class="flex gap-5">
+                        <span class="text-red-500 font-black shrink-0">2.</span>
+                        <span>햇빛에 장시간 노출 시 변형 될 수 있으니 그늘에 보관하십시오.</span>
+                    </li>
+                    <li class="flex gap-5">
+                        <span class="text-red-500 font-black shrink-0">3.</span>
+                        <span>떨어뜨리거나 무리한 힘을 가하지 마십시오.</span>
+                    </li>
+                    <li class="flex gap-5">
+                        <span class="text-red-500 font-black shrink-0">4.</span>
+                        <span>상처가 있는 곳에 사용하거나 너무 과하게 마사지하지 마십시오.</span>
+                    </li>
+                    <li class="flex gap-5">
+                        <span class="text-red-500 font-black shrink-0">5.</span>
+                        <span>끓는 물에 소독 시 재질이 변경 될 수 있으니 <span class="text-blue-600 font-bold">물로 가볍게 세척하십시오.</span></span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="mt-24 text-center">
+            <p class="text-3xl font-extrabold text-gray-400 italic">"가뿐한 하루의 시작, 가뿐뷰티와 함께하세요."</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="w-full py-16 text-center text-gray-400 border-t border-gray-100 bg-white">
+        <p class="text-base mb-2 font-medium">본 사이트의 디자인 및 이미지를 무단 사용할 수 없습니다.</p>
+        <p class="text-lg font-bold">COPYRIGHT © 가뿐뷰티. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
